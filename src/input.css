@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+.dark body {
+  @apply bg-white dark:bg-gray-900 text-gray-900 dark:text-white;
+}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+
+@layer utilities {
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100 dark:bg-gray-800;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-linear-to-b from-purple-600 to-purple-700 rounded-full;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    @apply from-purple-700 to-purple-800;
+  }
+
+  ::selection {
+    @apply bg-purple-600 text-white;
+  }
+}
