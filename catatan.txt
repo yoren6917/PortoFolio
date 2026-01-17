@@ -1,0 +1,12 @@
+# Script --Watch = oren
+
+# memiliki dua branch di proyek ini:
+ver-beta dan Master 
+
+# COMMIT:
+## Master
+SEBELUM FINAL
+FINAL
+
+## ver-beta:
+Fitur Lightbox dan Client
